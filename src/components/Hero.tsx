@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import { ChevronDown, Flame } from "lucide-react";
 import resume from "../assets/Resume.png";
 
-const roles = ["Web Developer", "Graphic Designer", "Creative Builder"];
+const roles = ["Web Developer", "Game Developer", "Creative Builder"];
 
 const Hero = () => {
   const [roleIndex, setRoleIndex] = useState(0);
