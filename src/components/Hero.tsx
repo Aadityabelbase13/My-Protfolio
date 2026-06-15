@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { ChevronDown, Flame } from "lucide-react";
-import resume from "../assets/resume.png";
+import resume from "../assets/Resume.png";
 
 const roles = ["Web Developer", "Graphic Designer", "Creative Builder"];
 
