@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { ChevronDown, Flame } from "lucide-react";
-import resume from "../assets/";
+import resume from "../assets/Aaditya_Belbase_Resume.pdf";
 
 const roles = ["Web Developer", "Game Developer", "Creative Builder"];
 
@@ -82,7 +82,7 @@ const Hero = () => {
               className="text-muted-foreground text-base md:text-lg max-w-lg mx-auto mb-10 opacity-0 animate-fade-up"
               style={{ animationDelay: "0.8s" }}
             >
-              I design and build modern, high-performance digital experiences.
+              Computer Engineering student exploring web and game development.
             </p>
 
             {/* Buttons */}
