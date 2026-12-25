@@ -44,12 +44,12 @@ const projects = [
     githubUrl: '#',
   },
   {
-    title: '2D Platformer Game',
+    title: 'Tic-Tac Game',
     description: 'A fun platformer game built with Unity, featuring custom sprites and level design.',
-    tags: ['Unity', 'C#', 'Game Design'],
+    tags: ['Java', 'Java', 'Game Design'],
     category: 'Other',
     liveUrl: '#',
-    githubUrl: '#',
+    githubUrl: 'https://github.com/Aadityabelbase13/Tic-Tac-Game',
   },
 ];
 

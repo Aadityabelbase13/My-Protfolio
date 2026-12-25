@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { ChevronDown, Flame, FileText } from 'lucide-react';
+import resume from '../assets/Aaditya_Belbase_Resume.pdf';
 
 const roles = ['Web Developer', 'Graphic Designer', 'Creative Builder'];
 
@@ -65,10 +66,10 @@ const Hero = () => {
             </div>
 
             <p
-              className="text-muted-foreground text-base md:text-lg max-w-lg mx-auto mb-10 opacity-0 animate-fade-up"
+              className="text-muted-foreground text-sm md:text-base max-w-lg mx-auto mb-10 opacity-0 animate-fade-up"
               style={{ animationDelay: '0.8s', textWrap: 'pretty' }}
             >
-              I design and build modern, high-performance digital experiences.
+              Computer Engineering student exploring web and game development.
             </p>
 
             <div
@@ -80,8 +81,8 @@ const Hero = () => {
                 View Projects
               </a>
               <button
-                onClick={() => window.open('/resume.png', '_blank')}
-                className="inline-flex items-center gap-2 text-sm px-6 py-3 rounded-full border-2 border-accent text-accent hover:bg-accent hover:text-black font-medium transition-all duration-300 active:scale-95"
+                onClick={() => window.open(resume, '_blank')}
+                className="inline-flex items-center gap-2 text-sm px-6 py-3 rounded-full borderonClick={() => window.open(resume, '_blank')}-2 border-accent text-accent hover:bg-accent hover:text-black font-medium transition-all duration-300 active:scale-95"
               >
                 <FileText size={16} />
                 View Resume
